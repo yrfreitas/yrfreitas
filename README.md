@@ -29,24 +29,26 @@
   </a>
 </h3>
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=120&color=A64CBF&section=footer&reversal=false&textBg=false&animation=fadeIn&fontAlignY=40&strokeWidth=0&descSize=0&descAlignY=59&fontSize=66&fontColor=EDA8FD)
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=19&duration=2500&pause=5000&color=EDD7F4&center=true&vCenter=true&width=700&lines=Veja+meus+projetos%3A;Acompanhe+minha+jornada%3A;"/>
-</p>
+![divisor](https://capsule-render.vercel.app/api?type=waving&height=120&color=A64CBF&section=footer&reversal=false&textBg=false&animation=fadeIn&fontAlignY=40&strokeWidth=0&descSize=0&descAlignY=59&fontSize=66&fontColor=EDA8FD)
 
 <br>
 
 ## Sobre
 
-Trabalho como desenvolvedor numa assistência técnica autorizada Panasonic.
-Todo dia sai uma equipe para atender clientes espalhados por São Paulo — e cada
-decisão de rota, peça e prazo tem custo real. É esse o problema que eu resolvo
-em código.
+Construí e mantive por um ano em produção o sistema de uma assistência técnica
+autorizada Panasonic. Todo dia saía uma equipe para atender clientes espalhados
+por São Paulo, e cada decisão de rota, peça e prazo tinha custo real. Foi esse o
+problema que resolvi em código.
 
 Estudo **Análise e Desenvolvimento de Sistemas** e sou formado em **Marketing**.
 Essa mistura virou meu jeito de trabalhar: conheço a operação por dentro, sei o
 que cada decisão custa, e construo com isso em mente.
+
+<br>
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=19&duration=2500&pause=5000&color=EDD7F4&center=true&vCenter=true&width=700&lines=Veja+meus+projetos%3A;Acompanhe+minha+jornada%3A;"/>
+</p>
 
 <br>
 
@@ -85,7 +87,7 @@ administrativo depois.
 
 ## Como penso sobre software
 
-> O que me interessa não é a tecnologia mais nova — é a decisão certa para o
+> O que me interessa não é a tecnologia mais nova, é a decisão certa para o
 > problema que está na minha frente.
 
 **O app funciona offline, mas nunca serve rota vinda de cache.**
