@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./cartao-terminal.png" width="720" />
+  <img src="./cartao-java.png" width="720" />
 </p>
 
 <p align="center">
