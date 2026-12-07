@@ -52,60 +52,36 @@ que cada decisão custa, e construo com isso em mente.
 
 <br>
 
-## Projeto em produção
+## Projeto principal
 
 <table>
 <tr>
 <td width="60%" valign="top">
 
-### 🗺️ [Portotec Roteiros](https://github.com/yrfreitas/portote_roteiros)
+### ☕ [Portotec Roteiros](https://github.com/yrfreitas/portote_roteiros)
 
-Roteirização e gestão de atendimentos técnicos.
+Sistema de gestão de uma assistência técnica, em Java.
 
-Um técnico atende de 6 a 10 clientes por dia. A ordem das visitas muda a
-quilometragem, o tempo em trânsito e quantos atendimentos cabem no dia.
-O sistema monta a rota, acompanha a execução em campo e fecha o ciclo
-administrativo depois.
+Ordem de serviço com máquina de estados, clientes, técnicos, catálogo de
+serviços e estoque com custo médio ponderado. Rodou um ano em produção
+atendendo a equipe todos os dias; o núcleo foi reescrito em Spring Boot.
+
+O estoque funciona como livro-razão: saldo e custo nunca são editados
+direto, toda alteração gera um movimento com o saldo resultante.
 
 </td>
 <td width="40%" valign="top">
 
 **O que tem dentro**
 
-`Nearest Neighbor + 2-opt`<br>
-`PWA instalável`<br>
-`Web Push`<br>
-`Google Sheets API`<br>
-`Leitura de XML da NF-e`<br>
-`Geocodificação em cascata`
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### ☕ [Portotec API](https://github.com/yrfreitas/portotec-api)
-
-API de ordens de serviço em Spring Boot.
-
-O domínio de uma assistência técnica modelado do zero em Java: cliente abre
-chamado, técnico recebe, o equipamento muda de estado e o serviço fecha.
-Construído sobre o que aprendi mantendo o sistema anterior em produção.
-
-</td>
-<td width="40%" valign="top">
-
-**O que tem dentro**
-
-`Spring Boot 3`<br>
+`Java 17`<br>
+`Spring Boot 3.5`<br>
 `Spring Data JPA`<br>
 `PostgreSQL`<br>
+`Flyway`<br>
 `Bean Validation`<br>
-`Maven`<br>
-`Docker`
+`JUnit 5 · Mockito`<br>
+`Maven · Docker`
 
 </td>
 </tr>
