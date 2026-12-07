@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=2200&pause=900&color=C59AD1&center=true&vCenter=true&width=700&lines=PYTHON;JAVASCRIPT;HTML+%26+CSS;SQL"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=2200&pause=900&color=C59AD1&center=true&vCenter=true&width=700&lines=JAVA;SQL+%26+POSTGRESQL;JAVASCRIPT;HTML+%26+CSS"/>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,flask,postgres,sqlite,js,html,css,git,github&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=java,postgres,sqlite,js,html,css,git,github&theme=dark" />
   </a>
 </p>
 
@@ -83,6 +83,34 @@ administrativo depois.
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### ☕ [Portotec API](https://github.com/yrfreitas/portotec-api)
+
+API de ordens de serviço em Spring Boot.
+
+O domínio de uma assistência técnica modelado do zero em Java: cliente abre
+chamado, técnico recebe, o equipamento muda de estado e o serviço fecha.
+Construído sobre o que aprendi mantendo o sistema anterior em produção.
+
+</td>
+<td width="40%" valign="top">
+
+**O que tem dentro**
+
+`Spring Boot 3`<br>
+`Spring Data JPA`<br>
+`PostgreSQL`<br>
+`Bean Validation`<br>
+`Maven`<br>
+`Docker`
+
+</td>
+</tr>
+</table>
+
 <br>
 
 ## Como penso sobre software
@@ -114,8 +142,8 @@ justificada.
 
 | Backend | Dados | Frontend | Integrações |
 |:---:|:---:|:---:|:---:|
-| Python · Flask | PostgreSQL · SQLite | JavaScript · Leaflet | Google Sheets · Web Push |
-| Gunicorn | Migrações idempotentes | Service Workers | IMAP · NF-e (XML) |
+| Java · Spring Boot | PostgreSQL · SQL | JavaScript · Leaflet | REST · Google Sheets |
+| Maven · Docker | Modelagem e migrações | Service Workers · PWA | Web Push · NF-e (XML) |
 
 </div>
 
